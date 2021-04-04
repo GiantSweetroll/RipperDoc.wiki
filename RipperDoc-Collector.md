@@ -1,6 +1,8 @@
 ## What is it?
 RipperDoc Collector is an app used to help contribute in the development of RipperDoc by submitting images to add to the dataset that will be used in training the neural network AI.
 
+<img src="https://github.com/GiantSweetroll/RipperDoc/blob/flutter-dataset-gather-app/Documentation/RipperDoc%20Collector/App%20Images/Screenshot_20210404-201928.png" width="300"> <img src="https://github.com/GiantSweetroll/RipperDoc/blob/flutter-dataset-gather-app/Documentation/RipperDoc%20Collector/App%20Images/Screenshot_20210404-202012.png" width="300"> <img src="https://github.com/GiantSweetroll/RipperDoc/blob/flutter-dataset-gather-app/Documentation/RipperDoc%20Collector/App%20Images/Screenshot_20210404-202029.png" width="300"> <img src="https://github.com/GiantSweetroll/RipperDoc/blob/flutter-dataset-gather-app/Documentation/RipperDoc%20Collector/App%20Images/Screenshot_20210404-202037.png" width="300">
+
 If you would like to contribute you can download the app below:
 
 ## Downloads
