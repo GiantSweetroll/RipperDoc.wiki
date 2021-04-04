@@ -1,4 +1,3 @@
-# RipperDoc Collector
 ## What is it?
 RipperDoc Collector is an app used to help contribute in the development of RipperDoc by submitting images to add to the dataset that will be used in training the neural network AI.
 
